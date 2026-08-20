@@ -1,0 +1,93 @@
+*{
+    background-color: white;
+}
+
+body {
+    color: black;
+}
+
+.main-body{
+    flex-direction: column;
+}
+
+
+.name-contact{
+    display: flex;
+    flex-direction: row;   
+    color: black;
+}
+.name{
+    display:flex;
+    justify-content: space-evenly; 
+    flex: 3;
+}
+#contact-details{
+    color: dimgray;
+}
+
+
+#profile-header {
+    display: flex;
+}
+figure {
+    text-align: center;
+}
+#pfp-image {
+    width: 150px;
+    height: auto;
+    padding: 0px 10px;
+}
+figcaption{
+    text-align: center;
+}
+.fig-name{
+    font-size: 18px;
+    font-weight: bold;
+}
+.fig-role{
+    font-size: 14px;
+    color: dimgray;
+}
+.fig-dept{
+    font-size: 14px;
+}
+#work-ex{
+    padding: 0px 50px;
+}
+.bio{
+    align-items: flex-start;
+}
+
+
+#acad-bg{
+    padding: 50px 10px;
+    width: auto;
+    color: black;
+}
+table, th, td {
+    border: 0.5px solid gainsboro;
+    padding: 1px 2px;
+}
+th:first-child, td:first-child{
+    width: 370px;
+}
+.table{
+    padding: 2px;
+}
+
+
+a{
+    color: #0645ad;
+    text-decoration: none;
+}
+
+a:hover{
+    color: #0b0080;
+    text-decoration: underline;
+}
+a:visited{
+    color: #0645ad;
+}
+footer{
+    color: dimgray;
+}
